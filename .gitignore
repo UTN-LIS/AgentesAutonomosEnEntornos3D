@@ -1,0 +1,51 @@
+# --- Unity (AgentesAutonomosEnEntornos3DUnity) ---
+AgentesAutonomosEnEntornos3DUnity/[Ll]ibrary/
+AgentesAutonomosEnEntornos3DUnity/[Tt]emp/
+AgentesAutonomosEnEntornos3DUnity/[Oo]bj/
+AgentesAutonomosEnEntornos3DUnity/[Bb]uild/
+AgentesAutonomosEnEntornos3DUnity/[Bb]uilds/
+AgentesAutonomosEnEntornos3DUnity/[Ll]ogs/
+AgentesAutonomosEnEntornos3DUnity/[Uu]ser[Ss]ettings/
+AgentesAutonomosEnEntornos3DUnity/[Mm]emoryCaptures/
+AgentesAutonomosEnEntornos3DUnity/Assets/AssetStoreTools*
+AgentesAutonomosEnEntornos3DUnity/*.csproj
+AgentesAutonomosEnEntornos3DUnity/*.unityproj
+AgentesAutonomosEnEntornos3DUnity/*.sln
+AgentesAutonomosEnEntornos3DUnity/*.suo
+AgentesAutonomosEnEntornos3DUnity/*.tmp
+AgentesAutonomosEnEntornos3DUnity/*.user
+AgentesAutonomosEnEntornos3DUnity/*.userprefs
+AgentesAutonomosEnEntornos3DUnity/*.pidb
+AgentesAutonomosEnEntornos3DUnity/*.booproj
+AgentesAutonomosEnEntornos3DUnity/*.svd
+AgentesAutonomosEnEntornos3DUnity/*.pdb
+AgentesAutonomosEnEntornos3DUnity/*.mdb
+AgentesAutonomosEnEntornos3DUnity/*.opendb
+AgentesAutonomosEnEntornos3DUnity/*.VC.db
+AgentesAutonomosEnEntornos3DUnity/*.pidb.meta
+AgentesAutonomosEnEntornos3DUnity/*.pdb.meta
+AgentesAutonomosEnEntornos3DUnity/*.mdb.meta
+AgentesAutonomosEnEntornos3DUnity/sysinfo.txt
+AgentesAutonomosEnEntornos3DUnity/*.apk
+AgentesAutonomosEnEntornos3DUnity/*.aab
+AgentesAutonomosEnEntornos3DUnity/*.unitypackage
+AgentesAutonomosEnEntornos3DUnity/crashlytics-build.properties
+
+# --- Python ---
+**/venv/
+**/.venv/
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+.env
+
+# --- Resultados locales de corridas ---
+**/results/runs/
+**/results/memory/
+**/results/paper_figures*/
+
+# --- OS / IDEs ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1694201658467642669
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4288865692127986147}
+  - component: {fileID: 3112548551103238180}
+  m_Layer: 0
+  m_Name: ProceduralExperimentRunner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4288865692127986147
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694201658467642669}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3112548551103238180
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1694201658467642669}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7e8efa47b9ef58b4caf0eff8eec6c6cc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EmbodiedSLM.ProceduralExperimentRunner
+  serverBaseUrl: http://127.0.0.1:8000
+  preset: 1
+  runId: dev_r1_calib
+  runNotes: Fix 1 (affirmative negative-exclusion) + Fix 2 (A3/A6 safety & noun isolation).
+    Full A0-A6 sweep on seed 0.
+  resumeExistingRun: 0
+  agentsToTest:
+  - A0
+  - A1a
+  - A1b
+  - A2
+  - A3
+  - A4
+  - A5
+  - A6
+  scenariosToTest:
+  - E1
+  - E2
+  - E3
+  - E4
+  - E5
+  - E6
+  - E7
+  - E8
+  - E9
+  - E10
+  seedsToTest: 000000000100000002000000
+  e9ConsecutiveEpisodes: 4
+  agentMoveSpeed: 12
+  episodeTimeoutS: 240
+  createOverheadCamera: 1
