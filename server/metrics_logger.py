@@ -64,7 +64,7 @@ class RunManager:
     def start_run(self, run_id: str, phase: str = "dev", notes: str = "", resume: bool = False) -> dict:
         base_id = _sanitize_run_id(run_id)
         candidate_dir = RUNS_DIR / base_id
-        csv_candidate = candidate_dir / "benchmark_summary.csv"
+        csv_candidate = candidate_dir / "episodes_summary.csv"
 
         # Modo RESUME: reabre una corrida interrumpida y devuelve los episodios ya guardados
         if resume and candidate_dir.exists() and csv_candidate.exists():
@@ -108,7 +108,7 @@ class RunManager:
         self.run_dir = candidate_dir
         self.traces_dir = candidate_dir / "traces"
         self.memory_dir = candidate_dir / "memory"
-        self.csv_file = candidate_dir / "benchmark_summary.csv"
+        self.csv_file = candidate_dir / "episodes_summary.csv"
         self.jsonl_file = candidate_dir / "episodes_log.jsonl"
 
         for d in (self.run_dir, self.traces_dir, self.memory_dir):

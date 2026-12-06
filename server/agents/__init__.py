@@ -1,4 +1,4 @@
-# Fábrica y registro de los 8 agentes (A0..A6)
+# Fábrica y registro de los 10 agentes (A0..A7_Lite)
 
 from typing import Dict
 
